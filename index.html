@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Participación en clase 2 - Análisis de Pingüinos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f4f6f7;
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        .contenedor {
+            background: white;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+        }
+        img {
+            width: 70%;
+            display: block;
+            margin: 20px auto;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Participación en clase 2</h1>
+
+<p><strong>Nombre:</strong> Odalys Mayte Pozo Orbe</p>
+
+<p><strong>Objetivo:</strong> Desarrollar la capacidad de seleccionar el tipo adecuado de gráfico para responder preguntas sobre datos categóricos y cuantitativos.</p>
+
+<p><strong>Dataset:</strong> https://raw.githubusercontent.com/erickedu85/dataset/master/penguins.csv</p>
+
+<div class="contenedor">
+    <h2>Pregunta 1: Distribución por grupo</h2>
+
+
+<p><strong>Pregunta:</strong> ¿Cómo varía la masa corporal entre especies e islas?</p>
+
+<p><strong>Tipo de gráfico:</strong> Diagrama de cajas (boxplot) con facetado por isla.</p>
+
+<p><strong>Justificación:</strong> 
+El boxplot permite analizar la distribución de una variable cuantitativa entre múltiples grupos. 
+El uso de subgráficos por isla facilita la comparación sin sobrecargar la visualización.
+</p>
+
+<img src="img/grafico1.png">
+
+<p><strong>Interpretación:</strong> 
+La especie Gentoo presenta mayor masa corporal, mientras que Adelie muestra valores más bajos. 
+Chinstrap se ubica en un rango intermedio. También se observan variaciones entre islas.
+</p>
+
+
+</div>
+
+<div class="contenedor">
+    <h2>Pregunta 2: Ubicación de especies</h2>
+
+
+<p><strong>Pregunta:</strong> ¿Qué especies se encuentran en cada isla?</p>
+
+<p><strong>Tipo de gráfico:</strong> Mapa de calor (heatmap).</p>
+
+<p><strong>Justificación:</strong> 
+El mapa de calor permite visualizar de forma clara la relación entre dos variables categóricas.
+</p>
+
+<img src="img/grafico2.png">
+
+<p><strong>Interpretación:</strong> 
+Adelie está presente en varias islas, mientras que Chinstrap y Gentoo aparecen en ubicaciones específicas, 
+lo que indica una distribución diferenciada por especie.
+</p>
+```
+
+</div>
+
+<div class="contenedor">
+    <h2>Pregunta 3: Diferencias entre sexos</h2>
+
+<p><strong>Pregunta:</strong> ¿Existen diferencias entre machos y hembras?</p>
+
+<p><strong>Variable:</strong> culmen_length_mm</p>
+
+<p><strong>Tipo de gráfico:</strong> Diagrama de cajas (boxplot).</p>
+
+<p><strong>Justificación:</strong> 
+Este gráfico permite comparar distribuciones entre dos grupos y observar diferencias en tendencia central y dispersión.
+</p>
+
+<img src="img/grafico3.png">
+
+<p><strong>Interpretación:</strong> 
+Los machos presentan mayor longitud de pico en promedio, aunque existe superposición entre ambos grupos.
+</p>
+
+
+</div>
+
+</body>
+</html>
